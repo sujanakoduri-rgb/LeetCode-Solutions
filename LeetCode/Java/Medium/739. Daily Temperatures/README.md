@@ -1,6 +1,6 @@
 # 📝 739. Daily Temperatures (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/daily-temperatures/?utm_source=chatgpt.com)
+🔗 [Problem Link](https://leetcode.com/problems/daily-temperatures/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
@@ -8,8 +8,8 @@
 Array, Stack, Monotonic Stack
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 61 ms
+- **Memory:** 107.1 MB
 
 ---
 
@@ -17,7 +17,7 @@ Array, Stack, Monotonic Stack
 
 Given an array of integers  `temperatures`  represents the daily temperatures, return  *an array*   `answer`   *such that*   `answer[i]`   *is the number of days you have to wait after the*   `ith`   *day to get a warmer temperature* . If there is no future day for which this is possible, keep  `answer[i] == 0`  instead.
 
-OriginalJava **Example 1:**
+**Example 1:**
 
 ```
 Input: temperatures = [73,74,75,71,69,72,76,73]
