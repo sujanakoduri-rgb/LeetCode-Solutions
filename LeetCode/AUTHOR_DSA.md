@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 15 / 238 (6.3%)
+- **Completed:** 16 / 238 (6.7%)
 
 ---
 
@@ -179,7 +179,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Strong Password Checker
 - [ ] Circular Sentence
 - [x] [Reverse Prefix of Word](./Java/Easy/2128. Reverse Prefix of Word/)
-- [ ] Reverse Words in a String
+- [x] [Reverse Words in a String](./Java/Medium/151. Reverse Words in a String/)
 - [x] [Length of Last Word](./Java/Easy/58. Length of Last Word/)
 - [ ] Reverse Words in a String III
 - [ ] Sorting the Sentence
