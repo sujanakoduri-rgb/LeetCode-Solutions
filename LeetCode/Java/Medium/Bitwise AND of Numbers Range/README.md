@@ -1,6 +1,6 @@
 # 📝 Bitwise AND of Numbers Range (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/bitwise-and-of-numbers-range/?envType=problem-list-v2&envId=bit-manipulation)
+🔗 [Problem Link](https://leetcode.com/problems/bitwise-and-of-numbers-range)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
