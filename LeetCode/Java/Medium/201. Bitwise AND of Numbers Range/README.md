@@ -8,8 +8,8 @@
 Bit Manipulation
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 10 ms
+- **Memory:** 45.5 MB
 
 ---
 
